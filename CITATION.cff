@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or the stored results, please cite the paper (preferred citation below)."
+title: "Code and results for: Operating-Condition-Dependent Behavioral Structure Selection for Sub-Terahertz Power Amplifiers in RF-Chain Simulation"
+type: software
+authors:
+  - family-names: "Zakka El Nashef"
+    given-names: "Georges"
+    orcid: "https://orcid.org/0000-0001-9297-0028"
+    affiliation: "College of Engineering and Technology, American University of the Middle East, Kuwait"
+  - family-names: "Ghanem"
+    given-names: "Haitham"
+    # TODO(authors): confirm ORCID before release; 0000-0002-7147-8154 is the value printed in the MDPI proof (not verified online)
+    orcid: "https://orcid.org/0000-0002-7147-8154"
+    affiliation: "College of Engineering and Technology, American University of the Middle East, Kuwait"
+license: MIT
+repository-code: "https://github.com/GZEN24/SUB_THZ_PA"
+keywords:
+  - power amplifier
+  - behavioral model
+  - sub-terahertz
+  - memory effects
+  - AM/AM-AM/PM
+  - RF-chain simulation
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Zakka El Nashef"
+      given-names: "Georges"
+    - family-names: "Ghanem"
+      given-names: "Haitham"
+  title: "Operating-Condition-Dependent Behavioral Structure Selection for Sub-Terahertz Power Amplifiers in RF-Chain Simulation"
+  journal: "Eng"
+  publisher:
+    name: "MDPI"
+  year: 2026
+  # TODO(authors): add volume, issue/article number, year and `doi:` when MDPI assigns them (no DOI yet; manuscript ID eng-4660296)

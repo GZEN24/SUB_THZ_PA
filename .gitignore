@@ -1,0 +1,12 @@
+# re-run output and caches
+results_rerun/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# third-party measurement data are not redistributed (see data/README.md)
+data/raw/
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
