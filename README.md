@@ -3,8 +3,8 @@
 Code, stored results and supplementary data for the paper
 
 > G. Zakka El Nashef and H. Ghanem, "Operating-Condition-Dependent Behavioral Structure Selection for Sub-Terahertz
-> Power Amplifiers in RF-Chain Simulation," *Eng* (MDPI), 2026. Manuscript ID eng-4660296.
-> **DOI: to be added once MDPI assigns it** (this repository will be updated then).
+> Power Amplifiers in RF-Chain Simulation," *Eng* (MDPI), vol. 7, no. 12, art. 684, 2026.
+> **DOI: [10.3390/eng7120684](https://doi.org/10.3390/eng7120684)** (open access, CC BY 4.0).
 
 ## What the study does
 
@@ -57,8 +57,21 @@ The measurements come from DaRUS (10.18419/DARUS-5816 and 10.18419/DARUS-5127), 
 
 ## Citation
 
-Use `CITATION.cff` (GitHub's "Cite this repository" button) or the paper above. The citation file will be completed with the DOI and
-volume/article number after publication.
+Use `CITATION.cff` (GitHub's "Cite this repository" button) or the paper above:
+
+```bibtex
+@article{ZakkaElNashef2026PA,
+  author  = {Zakka El Nashef, Georges and Ghanem, Haitham},
+  title   = {Operating-Condition-Dependent Behavioral Structure Selection for Sub-Terahertz Power Amplifiers in RF-Chain Simulation},
+  journal = {Eng},
+  publisher = {MDPI},
+  year    = {2026},
+  volume  = {7},
+  number  = {12},
+  pages   = {684},
+  doi     = {10.3390/eng7120684}
+}
+```
 
 ## Licence
 

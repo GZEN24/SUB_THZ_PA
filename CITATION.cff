@@ -9,7 +9,6 @@ authors:
     affiliation: "College of Engineering and Technology, American University of the Middle East, Kuwait"
   - family-names: "Ghanem"
     given-names: "Haitham"
-    # TODO(authors): confirm ORCID before release; 0000-0002-7147-8154 is the value printed in the MDPI proof (not verified online)
     orcid: "https://orcid.org/0000-0002-7147-8154"
     affiliation: "College of Engineering and Technology, American University of the Middle East, Kuwait"
 license: MIT
@@ -33,4 +32,8 @@ preferred-citation:
   publisher:
     name: "MDPI"
   year: 2026
-  # TODO(authors): add volume, issue/article number, year and `doi:` when MDPI assigns them (no DOI yet; manuscript ID eng-4660296)
+  volume: 7
+  issue: 12
+  number: 684
+  doi: "10.3390/eng7120684"
+  url: "https://doi.org/10.3390/eng7120684"
